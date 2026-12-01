@@ -20,7 +20,7 @@
     "e2e:typecheck": "cd e2e && npx tsc --noEmit -p ."
   },
   "devDependencies": {
-    "@openapitools/openapi-generator-cli": "2.42.0",
+    "@openapitools/openapi-generator-cli": "2.44.0",
     "yaml": "^2.9.1"
   }
 }
